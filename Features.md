@@ -3,6 +3,9 @@
 The following table shows how ranvis/robots-txt-processor will behave. Other modules' result may not be accurate.
 See the bottom list for what each behavior means.
 
+**NOT UPDATED** :
+Need to make it possible to specify PHP versions so that module will not emit compile error. Also want to add recently released modules...
+
 **rv=ranvis/robots-txt-processor**, b4=bee4/robots.txt, dg=diggin/diggin-robotrules, m6=m6web/roboxt, t1=t1gor/robots-txt-parser, tv=tomverran/robots-txt-checker
 
 |Feature/Behavior|rv|b4|dg|m6|t1|tv|
